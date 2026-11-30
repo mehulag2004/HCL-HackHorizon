@@ -1,0 +1,7 @@
+OFFICIAL REPUBLIC PASSPORT
+Full Name: Johnathan Doe
+Date of Birth: 1990-05-15
+Document Number: P98765432
+Issue Date: 2020-01-10
+Expiry Date: 2030-01-10
+Nationality: United States

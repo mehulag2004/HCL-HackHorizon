@@ -1,0 +1,2177 @@
+[
+  {
+    "_id": "6b0d378e552a9259f2489fe0",
+    "documentId": "6b0d378e552a9259f2489fdf",
+    "applicationId": "6b0d378e552a9259f2489fde",
+    "documentType": "identity",
+    "qualityScore": 94,
+    "ocrConfidence": 0.95,
+    "rawText": "OFFICIAL IDENTITY PROOF: Johnathan Doe DOB: 1990-05-15 ID: P98765432",
+    "extractedFields": {
+      "document_type": "passport",
+      "full_name": "Johnathan Doe",
+      "date_of_birth": "1990-05-15",
+      "id_number": "P98765432",
+      "address": null,
+      "issue_date": "2020-01-10",
+      "expiry_date": "2030-01-10",
+      "confidence": 0.94
+    },
+    "checks": [
+      {
+        "rule": "blur",
+        "name": "Image Sharpness",
+        "passed": true,
+        "message": "Sharp image"
+      },
+      {
+        "rule": "name_match",
+        "name": "Full Name Verification",
+        "passed": true,
+        "message": "Name matches application"
+      },
+      {
+        "rule": "document_expiry",
+        "name": "Document Validity & Expiry",
+        "passed": true,
+        "message": "Active valid document"
+      }
+    ],
+    "issues": [],
+    "suggestions": [
+      "No action needed"
+    ],
+    "summary": "Identity document passed initial checks.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.711Z",
+    "updatedAt": "2026-11-30T08:45:02.711Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f2489fe2",
+    "documentId": "6b0d378e552a9259f2489fe1",
+    "applicationId": "6b0d378e552a9259f2489fde",
+    "documentType": "address",
+    "qualityScore": 92,
+    "ocrConfidence": 0.93,
+    "rawText": "UTILITY BILL HOLDER: Johnathan Doe ADDRESS: 742 Evergreen Terrace, Springfield, IL 62704",
+    "extractedFields": {
+      "document_type": "utility_bill",
+      "full_name": "Johnathan Doe",
+      "date_of_birth": null,
+      "id_number": null,
+      "address": "742 Evergreen Terrace, Springfield, IL 62704",
+      "issue_date": "2026-10-15",
+      "expiry_date": null,
+      "confidence": 0.92
+    },
+    "checks": [
+      {
+        "rule": "document_freshness",
+        "name": "Proof Recency",
+        "passed": true,
+        "message": "Recent document"
+      },
+      {
+        "rule": "address_match",
+        "name": "Residential Address Verification",
+        "passed": true,
+        "message": "Address matches application form"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Address proof successfully validated.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.721Z",
+    "updatedAt": "2026-11-30T08:45:02.721Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f2489fe4",
+    "documentId": "6b0d378e552a9259f2489fe3",
+    "applicationId": "6b0d378e552a9259f2489fde",
+    "documentType": "photograph",
+    "qualityScore": 96,
+    "ocrConfidence": 1,
+    "extractedFields": {
+      "document_type": "portrait",
+      "full_name": "Johnathan Doe",
+      "confidence": 0.98
+    },
+    "checks": [
+      {
+        "rule": "face_detection",
+        "name": "Facial Portrait Verification",
+        "passed": true,
+        "message": "Clear single face detected"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Portrait photo passed verification.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.725Z",
+    "updatedAt": "2026-11-30T08:45:02.725Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f2489fe8",
+    "documentId": "6b0d378e552a9259f2489fe7",
+    "applicationId": "6b0d378e552a9259f2489fe6",
+    "documentType": "identity",
+    "qualityScore": 72,
+    "ocrConfidence": 0.95,
+    "rawText": "OFFICIAL IDENTITY PROOF: Sarah Jenkins DOB: 1988-11-20 ID: P54321098",
+    "extractedFields": {
+      "document_type": "passport",
+      "full_name": "Sarah Jenkins",
+      "date_of_birth": "1988-11-20",
+      "id_number": "P54321098",
+      "address": null,
+      "issue_date": "2020-01-10",
+      "expiry_date": "2022-04-12",
+      "confidence": 0.94
+    },
+    "checks": [
+      {
+        "rule": "blur",
+        "name": "Image Sharpness",
+        "passed": true,
+        "message": "Sharp image"
+      },
+      {
+        "rule": "name_match",
+        "name": "Full Name Verification",
+        "passed": true,
+        "message": "Name matches application"
+      },
+      {
+        "rule": "document_expiry",
+        "name": "Document Validity & Expiry",
+        "passed": false,
+        "message": "Expired on 2022-04-12"
+      }
+    ],
+    "issues": [
+      "Document expired on 2022-04-12. Please upload an active, unexpired document."
+    ],
+    "suggestions": [
+      "Please re-upload a clear, valid document"
+    ],
+    "summary": "Document expired on 2022-04-12. Please upload an active, unexpired document.",
+    "status": "fix_needed",
+    "requiresHumanReview": true,
+    "createdAt": "2026-11-30T08:45:02.732Z",
+    "updatedAt": "2026-11-30T08:45:02.732Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f2489fea",
+    "documentId": "6b0d378e552a9259f2489fe9",
+    "applicationId": "6b0d378e552a9259f2489fe6",
+    "documentType": "address",
+    "qualityScore": 92,
+    "ocrConfidence": 0.93,
+    "rawText": "UTILITY BILL HOLDER: Sarah Jenkins ADDRESS: 124 Conch Street, Bikini Bottom, Pacific",
+    "extractedFields": {
+      "document_type": "utility_bill",
+      "full_name": "Sarah Jenkins",
+      "date_of_birth": null,
+      "id_number": null,
+      "address": "124 Conch Street, Bikini Bottom, Pacific",
+      "issue_date": "2026-10-15",
+      "expiry_date": null,
+      "confidence": 0.92
+    },
+    "checks": [
+      {
+        "rule": "document_freshness",
+        "name": "Proof Recency",
+        "passed": true,
+        "message": "Recent document"
+      },
+      {
+        "rule": "address_match",
+        "name": "Residential Address Verification",
+        "passed": true,
+        "message": "Address matches application form"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Address proof successfully validated.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.741Z",
+    "updatedAt": "2026-11-30T08:45:02.741Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f2489fec",
+    "documentId": "6b0d378e552a9259f2489feb",
+    "applicationId": "6b0d378e552a9259f2489fe6",
+    "documentType": "photograph",
+    "qualityScore": 96,
+    "ocrConfidence": 1,
+    "extractedFields": {
+      "document_type": "portrait",
+      "full_name": "Sarah Jenkins",
+      "confidence": 0.98
+    },
+    "checks": [
+      {
+        "rule": "face_detection",
+        "name": "Facial Portrait Verification",
+        "passed": true,
+        "message": "Clear single face detected"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Portrait photo passed verification.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.744Z",
+    "updatedAt": "2026-11-30T08:45:02.744Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f2489ff1",
+    "documentId": "6b0d378e552a9259f2489ff0",
+    "applicationId": "6b0d378e552a9259f2489fef",
+    "documentType": "identity",
+    "qualityScore": 72,
+    "ocrConfidence": 0.95,
+    "rawText": "OFFICIAL IDENTITY PROOF: Michael Gary Scott DOB: 1965-03-15 ID: DL-PA-998811",
+    "extractedFields": {
+      "document_type": "passport",
+      "full_name": "Michael Gary Scott",
+      "date_of_birth": "1965-03-15",
+      "id_number": "DL-PA-998811",
+      "address": null,
+      "issue_date": "2020-01-10",
+      "expiry_date": "2030-01-10",
+      "confidence": 0.94
+    },
+    "checks": [
+      {
+        "rule": "blur",
+        "name": "Image Sharpness",
+        "passed": true,
+        "message": "Sharp image"
+      },
+      {
+        "rule": "name_match",
+        "name": "Full Name Verification",
+        "passed": false,
+        "message": "Name matches application"
+      },
+      {
+        "rule": "document_expiry",
+        "name": "Document Validity & Expiry",
+        "passed": true,
+        "message": "Active valid document"
+      }
+    ],
+    "issues": [
+      "Name mismatch: Document shows 'Robert Alexander Davis', but application is registered for 'Michael Gary Scott'."
+    ],
+    "suggestions": [
+      "Please re-upload a clear, valid document"
+    ],
+    "summary": "Name mismatch: Document shows 'Robert Alexander Davis', but application is registered for 'Michael Gary Scott'.",
+    "status": "fix_needed",
+    "requiresHumanReview": true,
+    "createdAt": "2026-11-30T08:45:02.757Z",
+    "updatedAt": "2026-11-30T08:45:02.757Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f2489ff3",
+    "documentId": "6b0d378e552a9259f2489ff2",
+    "applicationId": "6b0d378e552a9259f2489fef",
+    "documentType": "address",
+    "qualityScore": 92,
+    "ocrConfidence": 0.93,
+    "rawText": "UTILITY BILL HOLDER: Michael Gary Scott ADDRESS: 1725 Slough Avenue, Scranton, PA 18504",
+    "extractedFields": {
+      "document_type": "utility_bill",
+      "full_name": "Michael Gary Scott",
+      "date_of_birth": null,
+      "id_number": null,
+      "address": "1725 Slough Avenue, Scranton, PA 18504",
+      "issue_date": "2026-10-15",
+      "expiry_date": null,
+      "confidence": 0.92
+    },
+    "checks": [
+      {
+        "rule": "document_freshness",
+        "name": "Proof Recency",
+        "passed": true,
+        "message": "Recent document"
+      },
+      {
+        "rule": "address_match",
+        "name": "Residential Address Verification",
+        "passed": true,
+        "message": "Address matches application form"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Address proof successfully validated.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.760Z",
+    "updatedAt": "2026-11-30T08:45:02.760Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f2489ff5",
+    "documentId": "6b0d378e552a9259f2489ff4",
+    "applicationId": "6b0d378e552a9259f2489fef",
+    "documentType": "photograph",
+    "qualityScore": 96,
+    "ocrConfidence": 1,
+    "extractedFields": {
+      "document_type": "portrait",
+      "full_name": "Michael Gary Scott",
+      "confidence": 0.98
+    },
+    "checks": [
+      {
+        "rule": "face_detection",
+        "name": "Facial Portrait Verification",
+        "passed": true,
+        "message": "Clear single face detected"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Portrait photo passed verification.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.766Z",
+    "updatedAt": "2026-11-30T08:45:02.766Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f2489ffa",
+    "documentId": "6b0d378e552a9259f2489ff9",
+    "applicationId": "6b0d378e552a9259f2489ff8",
+    "documentType": "identity",
+    "qualityScore": 25,
+    "ocrConfidence": 0.22,
+    "rawText": "OFFICIAL IDENTITY PROOF: David Wallace DOB: 1968-07-22 ID: P44556677",
+    "extractedFields": {
+      "document_type": "passport",
+      "full_name": "David Wallace",
+      "date_of_birth": "1968-07-22",
+      "id_number": "P44556677",
+      "address": null,
+      "issue_date": "2020-01-10",
+      "expiry_date": "2030-01-10",
+      "confidence": 0.3
+    },
+    "checks": [
+      {
+        "rule": "blur",
+        "name": "Image Sharpness",
+        "passed": false,
+        "message": "Severe blur detected"
+      },
+      {
+        "rule": "name_match",
+        "name": "Full Name Verification",
+        "passed": true,
+        "message": "Name matches application"
+      },
+      {
+        "rule": "document_expiry",
+        "name": "Document Validity & Expiry",
+        "passed": true,
+        "message": "Active valid document"
+      }
+    ],
+    "issues": [
+      "Document image appears blurry (Sharpness index: 18.4). Text is unreadable."
+    ],
+    "suggestions": [
+      "Please re-upload a clear, valid document"
+    ],
+    "summary": "Document image appears blurry (Sharpness index: 18.4). Text is unreadable.",
+    "status": "unreadable",
+    "requiresHumanReview": true,
+    "createdAt": "2026-11-30T08:45:02.780Z",
+    "updatedAt": "2026-11-30T08:45:02.780Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f2489ffc",
+    "documentId": "6b0d378e552a9259f2489ffb",
+    "applicationId": "6b0d378e552a9259f2489ff8",
+    "documentType": "address",
+    "qualityScore": 92,
+    "ocrConfidence": 0.93,
+    "rawText": "UTILITY BILL HOLDER: David Wallace ADDRESS: 42 Wallaby Way, Sydney, NSW",
+    "extractedFields": {
+      "document_type": "utility_bill",
+      "full_name": "David Wallace",
+      "date_of_birth": null,
+      "id_number": null,
+      "address": "42 Wallaby Way, Sydney, NSW",
+      "issue_date": "2026-10-15",
+      "expiry_date": null,
+      "confidence": 0.92
+    },
+    "checks": [
+      {
+        "rule": "document_freshness",
+        "name": "Proof Recency",
+        "passed": true,
+        "message": "Recent document"
+      },
+      {
+        "rule": "address_match",
+        "name": "Residential Address Verification",
+        "passed": true,
+        "message": "Address matches application form"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Address proof successfully validated.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.793Z",
+    "updatedAt": "2026-11-30T08:45:02.793Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f2489ffe",
+    "documentId": "6b0d378e552a9259f2489ffd",
+    "applicationId": "6b0d378e552a9259f2489ff8",
+    "documentType": "photograph",
+    "qualityScore": 96,
+    "ocrConfidence": 1,
+    "extractedFields": {
+      "document_type": "portrait",
+      "full_name": "David Wallace",
+      "confidence": 0.98
+    },
+    "checks": [
+      {
+        "rule": "face_detection",
+        "name": "Facial Portrait Verification",
+        "passed": true,
+        "message": "Clear single face detected"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Portrait photo passed verification.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.797Z",
+    "updatedAt": "2026-11-30T08:45:02.797Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a003",
+    "documentId": "6b0d378e552a9259f248a002",
+    "applicationId": "6b0d378e552a9259f248a001",
+    "documentType": "identity",
+    "qualityScore": 94,
+    "ocrConfidence": 0.95,
+    "rawText": "OFFICIAL IDENTITY PROOF: Pamela Beesly DOB: 1979-03-25 ID: P33221100",
+    "extractedFields": {
+      "document_type": "passport",
+      "full_name": "Pamela Beesly",
+      "date_of_birth": "1979-03-25",
+      "id_number": "P33221100",
+      "address": null,
+      "issue_date": "2020-01-10",
+      "expiry_date": "2030-01-10",
+      "confidence": 0.94
+    },
+    "checks": [
+      {
+        "rule": "blur",
+        "name": "Image Sharpness",
+        "passed": true,
+        "message": "Sharp image"
+      },
+      {
+        "rule": "name_match",
+        "name": "Full Name Verification",
+        "passed": true,
+        "message": "Name matches application"
+      },
+      {
+        "rule": "document_expiry",
+        "name": "Document Validity & Expiry",
+        "passed": true,
+        "message": "Active valid document"
+      }
+    ],
+    "issues": [],
+    "suggestions": [
+      "No action needed"
+    ],
+    "summary": "Identity document passed initial checks.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.808Z",
+    "updatedAt": "2026-11-30T08:45:02.808Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a005",
+    "documentId": "6b0d378e552a9259f248a004",
+    "applicationId": "6b0d378e552a9259f248a001",
+    "documentType": "address",
+    "qualityScore": 75,
+    "ocrConfidence": 0.93,
+    "rawText": "UTILITY BILL HOLDER: Pamela Beesly ADDRESS: 742 Evergreen Terrace, Springfield, IL 62704",
+    "extractedFields": {
+      "document_type": "utility_bill",
+      "full_name": "Pamela Beesly",
+      "date_of_birth": null,
+      "id_number": null,
+      "address": "742 Evergreen Terrace, Springfield, IL 62704",
+      "issue_date": "2022-03-10",
+      "expiry_date": null,
+      "confidence": 0.92
+    },
+    "checks": [
+      {
+        "rule": "document_freshness",
+        "name": "Proof Recency",
+        "passed": false,
+        "message": "Document is over 180 days old"
+      },
+      {
+        "rule": "address_match",
+        "name": "Residential Address Verification",
+        "passed": true,
+        "message": "Address matches application form"
+      }
+    ],
+    "issues": [
+      "Address document is 980 days old (Issued 2022-03-10). Must be issued within the last 180 days."
+    ],
+    "suggestions": [
+      "Please upload an address document issued within 180 days"
+    ],
+    "summary": "Address document is 980 days old (Issued 2022-03-10). Must be issued within the last 180 days.",
+    "status": "fix_needed",
+    "requiresHumanReview": true,
+    "createdAt": "2026-11-30T08:45:02.810Z",
+    "updatedAt": "2026-11-30T08:45:02.810Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a007",
+    "documentId": "6b0d378e552a9259f248a006",
+    "applicationId": "6b0d378e552a9259f248a001",
+    "documentType": "photograph",
+    "qualityScore": 96,
+    "ocrConfidence": 1,
+    "extractedFields": {
+      "document_type": "portrait",
+      "full_name": "Pamela Beesly",
+      "confidence": 0.98
+    },
+    "checks": [
+      {
+        "rule": "face_detection",
+        "name": "Facial Portrait Verification",
+        "passed": true,
+        "message": "Clear single face detected"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Portrait photo passed verification.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.823Z",
+    "updatedAt": "2026-11-30T08:45:02.823Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a00c",
+    "documentId": "6b0d378e552a9259f248a00b",
+    "applicationId": "6b0d378e552a9259f248a00a",
+    "documentType": "identity",
+    "qualityScore": 94,
+    "ocrConfidence": 0.95,
+    "rawText": "OFFICIAL IDENTITY PROOF: Jim Halpert DOB: 1978-10-01 ID: P66778899",
+    "extractedFields": {
+      "document_type": "passport",
+      "full_name": "Jim Halpert",
+      "date_of_birth": "1978-10-01",
+      "id_number": "P66778899",
+      "address": null,
+      "issue_date": "2020-01-10",
+      "expiry_date": "2030-01-10",
+      "confidence": 0.94
+    },
+    "checks": [
+      {
+        "rule": "blur",
+        "name": "Image Sharpness",
+        "passed": true,
+        "message": "Sharp image"
+      },
+      {
+        "rule": "name_match",
+        "name": "Full Name Verification",
+        "passed": true,
+        "message": "Name matches application"
+      },
+      {
+        "rule": "document_expiry",
+        "name": "Document Validity & Expiry",
+        "passed": true,
+        "message": "Active valid document"
+      }
+    ],
+    "issues": [],
+    "suggestions": [
+      "No action needed"
+    ],
+    "summary": "Identity document passed initial checks.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.832Z",
+    "updatedAt": "2026-11-30T08:45:02.832Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a00e",
+    "documentId": "6b0d378e552a9259f248a00d",
+    "applicationId": "6b0d378e552a9259f248a00a",
+    "documentType": "address",
+    "qualityScore": 92,
+    "ocrConfidence": 0.93,
+    "rawText": "UTILITY BILL HOLDER: Jim Halpert ADDRESS: 343 Walnut Street, Philadelphia, PA 19106",
+    "extractedFields": {
+      "document_type": "utility_bill",
+      "full_name": "Jim Halpert",
+      "date_of_birth": null,
+      "id_number": null,
+      "address": "343 Walnut Street, Philadelphia, PA 19106",
+      "issue_date": "2026-10-15",
+      "expiry_date": null,
+      "confidence": 0.92
+    },
+    "checks": [
+      {
+        "rule": "document_freshness",
+        "name": "Proof Recency",
+        "passed": true,
+        "message": "Recent document"
+      },
+      {
+        "rule": "address_match",
+        "name": "Residential Address Verification",
+        "passed": true,
+        "message": "Address matches application form"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Address proof successfully validated.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.836Z",
+    "updatedAt": "2026-11-30T08:45:02.836Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a010",
+    "documentId": "6b0d378e552a9259f248a00f",
+    "applicationId": "6b0d378e552a9259f248a00a",
+    "documentType": "photograph",
+    "qualityScore": 96,
+    "ocrConfidence": 1,
+    "extractedFields": {
+      "document_type": "portrait",
+      "full_name": "Jim Halpert",
+      "confidence": 0.98
+    },
+    "checks": [
+      {
+        "rule": "face_detection",
+        "name": "Facial Portrait Verification",
+        "passed": true,
+        "message": "Clear single face detected"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Portrait photo passed verification.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.838Z",
+    "updatedAt": "2026-11-30T08:45:02.838Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a015",
+    "documentId": "6b0d378e552a9259f248a014",
+    "applicationId": "6b0d378e552a9259f248a013",
+    "documentType": "identity",
+    "qualityScore": 94,
+    "ocrConfidence": 0.95,
+    "rawText": "OFFICIAL IDENTITY PROOF: Dwight Kurt Schrute DOB: 1970-01-20 ID: DL-PA-123456",
+    "extractedFields": {
+      "document_type": "passport",
+      "full_name": "Dwight Kurt Schrute",
+      "date_of_birth": "1970-01-20",
+      "id_number": "DL-PA-123456",
+      "address": null,
+      "issue_date": "2020-01-10",
+      "expiry_date": "2030-01-10",
+      "confidence": 0.94
+    },
+    "checks": [
+      {
+        "rule": "blur",
+        "name": "Image Sharpness",
+        "passed": true,
+        "message": "Sharp image"
+      },
+      {
+        "rule": "name_match",
+        "name": "Full Name Verification",
+        "passed": true,
+        "message": "Name matches application"
+      },
+      {
+        "rule": "document_expiry",
+        "name": "Document Validity & Expiry",
+        "passed": true,
+        "message": "Active valid document"
+      }
+    ],
+    "issues": [],
+    "suggestions": [
+      "No action needed"
+    ],
+    "summary": "Identity document passed initial checks.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.856Z",
+    "updatedAt": "2026-11-30T08:45:02.856Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a017",
+    "documentId": "6b0d378e552a9259f248a016",
+    "applicationId": "6b0d378e552a9259f248a013",
+    "documentType": "address",
+    "qualityScore": 92,
+    "ocrConfidence": 0.93,
+    "rawText": "UTILITY BILL HOLDER: Dwight Kurt Schrute ADDRESS: Schrute Farms, Honesdale, PA 18431",
+    "extractedFields": {
+      "document_type": "utility_bill",
+      "full_name": "Dwight Kurt Schrute",
+      "date_of_birth": null,
+      "id_number": null,
+      "address": "Schrute Farms, Honesdale, PA 18431",
+      "issue_date": "2026-10-15",
+      "expiry_date": null,
+      "confidence": 0.92
+    },
+    "checks": [
+      {
+        "rule": "document_freshness",
+        "name": "Proof Recency",
+        "passed": true,
+        "message": "Recent document"
+      },
+      {
+        "rule": "address_match",
+        "name": "Residential Address Verification",
+        "passed": true,
+        "message": "Address matches application form"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Address proof successfully validated.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.859Z",
+    "updatedAt": "2026-11-30T08:45:02.859Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a019",
+    "documentId": "6b0d378e552a9259f248a018",
+    "applicationId": "6b0d378e552a9259f248a013",
+    "documentType": "photograph",
+    "qualityScore": 96,
+    "ocrConfidence": 1,
+    "extractedFields": {
+      "document_type": "portrait",
+      "full_name": "Dwight Kurt Schrute",
+      "confidence": 0.98
+    },
+    "checks": [
+      {
+        "rule": "face_detection",
+        "name": "Facial Portrait Verification",
+        "passed": true,
+        "message": "Clear single face detected"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Portrait photo passed verification.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.867Z",
+    "updatedAt": "2026-11-30T08:45:02.867Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a01e",
+    "documentId": "6b0d378e552a9259f248a01d",
+    "applicationId": "6b0d378e552a9259f248a01c",
+    "documentType": "identity",
+    "qualityScore": 25,
+    "ocrConfidence": 0.22,
+    "rawText": "OFFICIAL IDENTITY PROOF: Ryan Howard DOB: 1982-05-05 ID: P00099988",
+    "extractedFields": {
+      "document_type": "passport",
+      "full_name": "Ryan Howard",
+      "date_of_birth": "1982-05-05",
+      "id_number": "P00099988",
+      "address": null,
+      "issue_date": "2020-01-10",
+      "expiry_date": "2030-01-10",
+      "confidence": 0.3
+    },
+    "checks": [
+      {
+        "rule": "blur",
+        "name": "Image Sharpness",
+        "passed": false,
+        "message": "Severe blur detected"
+      },
+      {
+        "rule": "name_match",
+        "name": "Full Name Verification",
+        "passed": true,
+        "message": "Name matches application"
+      },
+      {
+        "rule": "document_expiry",
+        "name": "Document Validity & Expiry",
+        "passed": true,
+        "message": "Active valid document"
+      }
+    ],
+    "issues": [
+      "Repeated blurry uploads, unverified credentials."
+    ],
+    "suggestions": [
+      "Please re-upload a clear, valid document"
+    ],
+    "summary": "Repeated blurry uploads, unverified credentials.",
+    "status": "unreadable",
+    "requiresHumanReview": true,
+    "createdAt": "2026-11-30T08:45:02.881Z",
+    "updatedAt": "2026-11-30T08:45:02.881Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a020",
+    "documentId": "6b0d378e552a9259f248a01f",
+    "applicationId": "6b0d378e552a9259f248a01c",
+    "documentType": "address",
+    "qualityScore": 75,
+    "ocrConfidence": 0.93,
+    "rawText": "UTILITY BILL HOLDER: Ryan Howard ADDRESS: Bowling Alley Loft, Scranton, PA 18504",
+    "extractedFields": {
+      "document_type": "utility_bill",
+      "full_name": "Ryan Howard",
+      "date_of_birth": null,
+      "id_number": null,
+      "address": "Bowling Alley Loft, Scranton, PA 18504",
+      "issue_date": "2022-03-10",
+      "expiry_date": null,
+      "confidence": 0.92
+    },
+    "checks": [
+      {
+        "rule": "document_freshness",
+        "name": "Proof Recency",
+        "passed": false,
+        "message": "Document is over 180 days old"
+      },
+      {
+        "rule": "address_match",
+        "name": "Residential Address Verification",
+        "passed": true,
+        "message": "Address matches application form"
+      }
+    ],
+    "issues": [
+      "Address proof outdated."
+    ],
+    "suggestions": [
+      "Please upload an address document issued within 180 days"
+    ],
+    "summary": "Address proof outdated.",
+    "status": "fix_needed",
+    "requiresHumanReview": true,
+    "createdAt": "2026-11-30T08:45:02.886Z",
+    "updatedAt": "2026-11-30T08:45:02.886Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a022",
+    "documentId": "6b0d378e552a9259f248a021",
+    "applicationId": "6b0d378e552a9259f248a01c",
+    "documentType": "photograph",
+    "qualityScore": 45,
+    "ocrConfidence": 1,
+    "extractedFields": {
+      "document_type": "portrait",
+      "full_name": "Ryan Howard",
+      "confidence": 0.4
+    },
+    "checks": [
+      {
+        "rule": "face_detection",
+        "name": "Facial Portrait Verification",
+        "passed": false,
+        "message": "No human face detected"
+      }
+    ],
+    "issues": [
+      "No human face detected"
+    ],
+    "suggestions": [
+      "Upload an individual portrait facing the camera"
+    ],
+    "summary": "Portrait failed face detection check.",
+    "status": "fix_needed",
+    "requiresHumanReview": true,
+    "createdAt": "2026-11-30T08:45:02.890Z",
+    "updatedAt": "2026-11-30T08:45:02.890Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a027",
+    "documentId": "6b0d378e552a9259f248a026",
+    "applicationId": "6b0d378e552a9259f248a025",
+    "documentType": "identity",
+    "qualityScore": 94,
+    "ocrConfidence": 0.95,
+    "rawText": "OFFICIAL IDENTITY PROOF: Angela Martin DOB: 1974-06-25 ID: P77889911",
+    "extractedFields": {
+      "document_type": "passport",
+      "full_name": "Angela Martin",
+      "date_of_birth": "1974-06-25",
+      "id_number": "P77889911",
+      "address": null,
+      "issue_date": "2020-01-10",
+      "expiry_date": "2030-01-10",
+      "confidence": 0.94
+    },
+    "checks": [
+      {
+        "rule": "blur",
+        "name": "Image Sharpness",
+        "passed": true,
+        "message": "Sharp image"
+      },
+      {
+        "rule": "name_match",
+        "name": "Full Name Verification",
+        "passed": true,
+        "message": "Name matches application"
+      },
+      {
+        "rule": "document_expiry",
+        "name": "Document Validity & Expiry",
+        "passed": true,
+        "message": "Active valid document"
+      }
+    ],
+    "issues": [],
+    "suggestions": [
+      "No action needed"
+    ],
+    "summary": "Identity document passed initial checks.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.908Z",
+    "updatedAt": "2026-11-30T08:45:02.908Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a029",
+    "documentId": "6b0d378e552a9259f248a028",
+    "applicationId": "6b0d378e552a9259f248a025",
+    "documentType": "address",
+    "qualityScore": 92,
+    "ocrConfidence": 0.93,
+    "rawText": "UTILITY BILL HOLDER: Angela Martin ADDRESS: 45 Feline Way, Scranton, PA 18504",
+    "extractedFields": {
+      "document_type": "utility_bill",
+      "full_name": "Angela Martin",
+      "date_of_birth": null,
+      "id_number": null,
+      "address": "45 Feline Way, Scranton, PA 18504",
+      "issue_date": "2026-10-15",
+      "expiry_date": null,
+      "confidence": 0.92
+    },
+    "checks": [
+      {
+        "rule": "document_freshness",
+        "name": "Proof Recency",
+        "passed": true,
+        "message": "Recent document"
+      },
+      {
+        "rule": "address_match",
+        "name": "Residential Address Verification",
+        "passed": true,
+        "message": "Address matches application form"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Address proof successfully validated.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.919Z",
+    "updatedAt": "2026-11-30T08:45:02.919Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a02b",
+    "documentId": "6b0d378e552a9259f248a02a",
+    "applicationId": "6b0d378e552a9259f248a025",
+    "documentType": "photograph",
+    "qualityScore": 96,
+    "ocrConfidence": 1,
+    "extractedFields": {
+      "document_type": "portrait",
+      "full_name": "Angela Martin",
+      "confidence": 0.98
+    },
+    "checks": [
+      {
+        "rule": "face_detection",
+        "name": "Facial Portrait Verification",
+        "passed": true,
+        "message": "Clear single face detected"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Portrait photo passed verification.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.929Z",
+    "updatedAt": "2026-11-30T08:45:02.929Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a030",
+    "documentId": "6b0d378e552a9259f248a02f",
+    "applicationId": "6b0d378e552a9259f248a02e",
+    "documentType": "identity",
+    "qualityScore": 94,
+    "ocrConfidence": 0.95,
+    "rawText": "OFFICIAL IDENTITY PROOF: Stanley Hudson DOB: 1958-07-15 ID: DL-FL-445522",
+    "extractedFields": {
+      "document_type": "passport",
+      "full_name": "Stanley Hudson",
+      "date_of_birth": "1958-07-15",
+      "id_number": "DL-FL-445522",
+      "address": null,
+      "issue_date": "2020-01-10",
+      "expiry_date": "2030-01-10",
+      "confidence": 0.94
+    },
+    "checks": [
+      {
+        "rule": "blur",
+        "name": "Image Sharpness",
+        "passed": true,
+        "message": "Sharp image"
+      },
+      {
+        "rule": "name_match",
+        "name": "Full Name Verification",
+        "passed": true,
+        "message": "Name matches application"
+      },
+      {
+        "rule": "document_expiry",
+        "name": "Document Validity & Expiry",
+        "passed": true,
+        "message": "Active valid document"
+      }
+    ],
+    "issues": [],
+    "suggestions": [
+      "No action needed"
+    ],
+    "summary": "Identity document passed initial checks.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.944Z",
+    "updatedAt": "2026-11-30T08:45:02.944Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a032",
+    "documentId": "6b0d378e552a9259f248a031",
+    "applicationId": "6b0d378e552a9259f248a02e",
+    "documentType": "address",
+    "qualityScore": 92,
+    "ocrConfidence": 0.93,
+    "rawText": "UTILITY BILL HOLDER: Stanley Hudson ADDRESS: 88 Lighthouse Cove, Tampa, FL 33602",
+    "extractedFields": {
+      "document_type": "utility_bill",
+      "full_name": "Stanley Hudson",
+      "date_of_birth": null,
+      "id_number": null,
+      "address": "88 Lighthouse Cove, Tampa, FL 33602",
+      "issue_date": "2026-10-15",
+      "expiry_date": null,
+      "confidence": 0.92
+    },
+    "checks": [
+      {
+        "rule": "document_freshness",
+        "name": "Proof Recency",
+        "passed": true,
+        "message": "Recent document"
+      },
+      {
+        "rule": "address_match",
+        "name": "Residential Address Verification",
+        "passed": true,
+        "message": "Address matches application form"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Address proof successfully validated.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.950Z",
+    "updatedAt": "2026-11-30T08:45:02.950Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a034",
+    "documentId": "6b0d378e552a9259f248a033",
+    "applicationId": "6b0d378e552a9259f248a02e",
+    "documentType": "photograph",
+    "qualityScore": 96,
+    "ocrConfidence": 1,
+    "extractedFields": {
+      "document_type": "portrait",
+      "full_name": "Stanley Hudson",
+      "confidence": 0.98
+    },
+    "checks": [
+      {
+        "rule": "face_detection",
+        "name": "Facial Portrait Verification",
+        "passed": true,
+        "message": "Clear single face detected"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Portrait photo passed verification.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.956Z",
+    "updatedAt": "2026-11-30T08:45:02.956Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a039",
+    "documentId": "6b0d378e552a9259f248a038",
+    "applicationId": "6b0d378e552a9259f248a037",
+    "documentType": "identity",
+    "qualityScore": 94,
+    "ocrConfidence": 0.95,
+    "rawText": "OFFICIAL IDENTITY PROOF: Kevin Malone DOB: 1972-11-29 ID: P12398745",
+    "extractedFields": {
+      "document_type": "passport",
+      "full_name": "Kevin Malone",
+      "date_of_birth": "1972-11-29",
+      "id_number": "P12398745",
+      "address": null,
+      "issue_date": "2020-01-10",
+      "expiry_date": "2030-01-10",
+      "confidence": 0.94
+    },
+    "checks": [
+      {
+        "rule": "blur",
+        "name": "Image Sharpness",
+        "passed": true,
+        "message": "Sharp image"
+      },
+      {
+        "rule": "name_match",
+        "name": "Full Name Verification",
+        "passed": true,
+        "message": "Name matches application"
+      },
+      {
+        "rule": "document_expiry",
+        "name": "Document Validity & Expiry",
+        "passed": true,
+        "message": "Active valid document"
+      }
+    ],
+    "issues": [],
+    "suggestions": [
+      "No action needed"
+    ],
+    "summary": "Identity document passed initial checks.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.966Z",
+    "updatedAt": "2026-11-30T08:45:02.966Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a03b",
+    "documentId": "6b0d378e552a9259f248a03a",
+    "applicationId": "6b0d378e552a9259f248a037",
+    "documentType": "address",
+    "qualityScore": 92,
+    "ocrConfidence": 0.93,
+    "rawText": "UTILITY BILL HOLDER: Kevin Malone ADDRESS: 10 Chili Road, Scranton, PA 18504",
+    "extractedFields": {
+      "document_type": "utility_bill",
+      "full_name": "Kevin Malone",
+      "date_of_birth": null,
+      "id_number": null,
+      "address": "10 Chili Road, Scranton, PA 18504",
+      "issue_date": "2026-10-15",
+      "expiry_date": null,
+      "confidence": 0.92
+    },
+    "checks": [
+      {
+        "rule": "document_freshness",
+        "name": "Proof Recency",
+        "passed": true,
+        "message": "Recent document"
+      },
+      {
+        "rule": "address_match",
+        "name": "Residential Address Verification",
+        "passed": true,
+        "message": "Address matches application form"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Address proof successfully validated.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.972Z",
+    "updatedAt": "2026-11-30T08:45:02.972Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a03d",
+    "documentId": "6b0d378e552a9259f248a03c",
+    "applicationId": "6b0d378e552a9259f248a037",
+    "documentType": "photograph",
+    "qualityScore": 45,
+    "ocrConfidence": 1,
+    "extractedFields": {
+      "document_type": "portrait",
+      "full_name": "Kevin Malone",
+      "confidence": 0.4
+    },
+    "checks": [
+      {
+        "rule": "face_detection",
+        "name": "Facial Portrait Verification",
+        "passed": false,
+        "message": "No human face detected"
+      }
+    ],
+    "issues": [
+      "No human face detected in the photo. Please upload a clear passport-style portrait."
+    ],
+    "suggestions": [
+      "Upload an individual portrait facing the camera"
+    ],
+    "summary": "Portrait failed face detection check.",
+    "status": "fix_needed",
+    "requiresHumanReview": true,
+    "createdAt": "2026-11-30T08:45:02.977Z",
+    "updatedAt": "2026-11-30T08:45:02.977Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a042",
+    "documentId": "6b0d378e552a9259f248a041",
+    "applicationId": "6b0d378e552a9259f248a040",
+    "documentType": "identity",
+    "qualityScore": 94,
+    "ocrConfidence": 0.95,
+    "rawText": "OFFICIAL IDENTITY PROOF: Toby Flenderson DOB: 1963-02-22 ID: P99112233",
+    "extractedFields": {
+      "document_type": "passport",
+      "full_name": "Toby Flenderson",
+      "date_of_birth": "1963-02-22",
+      "id_number": "P99112233",
+      "address": null,
+      "issue_date": "2020-01-10",
+      "expiry_date": "2030-01-10",
+      "confidence": 0.94
+    },
+    "checks": [
+      {
+        "rule": "blur",
+        "name": "Image Sharpness",
+        "passed": true,
+        "message": "Sharp image"
+      },
+      {
+        "rule": "name_match",
+        "name": "Full Name Verification",
+        "passed": true,
+        "message": "Name matches application"
+      },
+      {
+        "rule": "document_expiry",
+        "name": "Document Validity & Expiry",
+        "passed": true,
+        "message": "Active valid document"
+      }
+    ],
+    "issues": [],
+    "suggestions": [
+      "No action needed"
+    ],
+    "summary": "Identity document passed initial checks.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.986Z",
+    "updatedAt": "2026-11-30T08:45:02.986Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a044",
+    "documentId": "6b0d378e552a9259f248a043",
+    "applicationId": "6b0d378e552a9259f248a040",
+    "documentType": "address",
+    "qualityScore": 75,
+    "ocrConfidence": 0.93,
+    "rawText": "UTILITY BILL HOLDER: Toby Flenderson ADDRESS: Playa Hermosa, Guanacaste, Costa Rica",
+    "extractedFields": {
+      "document_type": "utility_bill",
+      "full_name": "Toby Flenderson",
+      "date_of_birth": null,
+      "id_number": null,
+      "address": "Playa Hermosa, Guanacaste, Costa Rica",
+      "issue_date": "2026-10-15",
+      "expiry_date": null,
+      "confidence": 0.92
+    },
+    "checks": [
+      {
+        "rule": "document_freshness",
+        "name": "Proof Recency",
+        "passed": true,
+        "message": "Recent document"
+      },
+      {
+        "rule": "address_match",
+        "name": "Residential Address Verification",
+        "passed": true,
+        "message": "Address matches application form"
+      }
+    ],
+    "issues": [
+      "Address difference detected: Document shows Evergreen Terrace, application states Costa Rica."
+    ],
+    "suggestions": [
+      "Please upload an address document issued within 180 days"
+    ],
+    "summary": "Address difference detected: Document shows Evergreen Terrace, application states Costa Rica.",
+    "status": "fix_needed",
+    "requiresHumanReview": true,
+    "createdAt": "2026-11-30T08:45:02.989Z",
+    "updatedAt": "2026-11-30T08:45:02.989Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a046",
+    "documentId": "6b0d378e552a9259f248a045",
+    "applicationId": "6b0d378e552a9259f248a040",
+    "documentType": "photograph",
+    "qualityScore": 96,
+    "ocrConfidence": 1,
+    "extractedFields": {
+      "document_type": "portrait",
+      "full_name": "Toby Flenderson",
+      "confidence": 0.98
+    },
+    "checks": [
+      {
+        "rule": "face_detection",
+        "name": "Facial Portrait Verification",
+        "passed": true,
+        "message": "Clear single face detected"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Portrait photo passed verification.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:02.992Z",
+    "updatedAt": "2026-11-30T08:45:02.992Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a04b",
+    "documentId": "6b0d378e552a9259f248a04a",
+    "applicationId": "6b0d378e552a9259f248a049",
+    "documentType": "identity",
+    "qualityScore": 94,
+    "ocrConfidence": 0.95,
+    "rawText": "OFFICIAL IDENTITY PROOF: Kelly Kapoor DOB: 1980-04-05 ID: DL-OH-882211",
+    "extractedFields": {
+      "document_type": "passport",
+      "full_name": "Kelly Kapoor",
+      "date_of_birth": "1980-04-05",
+      "id_number": "DL-OH-882211",
+      "address": null,
+      "issue_date": "2020-01-10",
+      "expiry_date": "2030-01-10",
+      "confidence": 0.94
+    },
+    "checks": [
+      {
+        "rule": "blur",
+        "name": "Image Sharpness",
+        "passed": true,
+        "message": "Sharp image"
+      },
+      {
+        "rule": "name_match",
+        "name": "Full Name Verification",
+        "passed": true,
+        "message": "Name matches application"
+      },
+      {
+        "rule": "document_expiry",
+        "name": "Document Validity & Expiry",
+        "passed": true,
+        "message": "Active valid document"
+      }
+    ],
+    "issues": [],
+    "suggestions": [
+      "No action needed"
+    ],
+    "summary": "Identity document passed initial checks.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:03.000Z",
+    "updatedAt": "2026-11-30T08:45:03.000Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a04d",
+    "documentId": "6b0d378f552a9259f248a04c",
+    "applicationId": "6b0d378e552a9259f248a049",
+    "documentType": "address",
+    "qualityScore": 92,
+    "ocrConfidence": 0.93,
+    "rawText": "UTILITY BILL HOLDER: Kelly Kapoor ADDRESS: 22 Fashion Court, Scranton, PA 18504",
+    "extractedFields": {
+      "document_type": "utility_bill",
+      "full_name": "Kelly Kapoor",
+      "date_of_birth": null,
+      "id_number": null,
+      "address": "22 Fashion Court, Scranton, PA 18504",
+      "issue_date": "2026-10-15",
+      "expiry_date": null,
+      "confidence": 0.92
+    },
+    "checks": [
+      {
+        "rule": "document_freshness",
+        "name": "Proof Recency",
+        "passed": true,
+        "message": "Recent document"
+      },
+      {
+        "rule": "address_match",
+        "name": "Residential Address Verification",
+        "passed": true,
+        "message": "Address matches application form"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Address proof successfully validated.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:03.003Z",
+    "updatedAt": "2026-11-30T08:45:03.003Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a04f",
+    "documentId": "6b0d378f552a9259f248a04e",
+    "applicationId": "6b0d378e552a9259f248a049",
+    "documentType": "photograph",
+    "qualityScore": 96,
+    "ocrConfidence": 1,
+    "extractedFields": {
+      "document_type": "portrait",
+      "full_name": "Kelly Kapoor",
+      "confidence": 0.98
+    },
+    "checks": [
+      {
+        "rule": "face_detection",
+        "name": "Facial Portrait Verification",
+        "passed": true,
+        "message": "Clear single face detected"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Portrait photo passed verification.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:03.005Z",
+    "updatedAt": "2026-11-30T08:45:03.005Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a054",
+    "documentId": "6b0d378f552a9259f248a053",
+    "applicationId": "6b0d378f552a9259f248a052",
+    "documentType": "identity",
+    "qualityScore": 94,
+    "ocrConfidence": 0.95,
+    "rawText": "OFFICIAL IDENTITY PROOF: Oscar Martinez DOB: 1968-12-08 ID: P88334411",
+    "extractedFields": {
+      "document_type": "passport",
+      "full_name": "Oscar Martinez",
+      "date_of_birth": "1968-12-08",
+      "id_number": "P88334411",
+      "address": null,
+      "issue_date": "2020-01-10",
+      "expiry_date": "2030-01-10",
+      "confidence": 0.94
+    },
+    "checks": [
+      {
+        "rule": "blur",
+        "name": "Image Sharpness",
+        "passed": true,
+        "message": "Sharp image"
+      },
+      {
+        "rule": "name_match",
+        "name": "Full Name Verification",
+        "passed": true,
+        "message": "Name matches application"
+      },
+      {
+        "rule": "document_expiry",
+        "name": "Document Validity & Expiry",
+        "passed": true,
+        "message": "Active valid document"
+      }
+    ],
+    "issues": [],
+    "suggestions": [
+      "No action needed"
+    ],
+    "summary": "Identity document passed initial checks.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:03.011Z",
+    "updatedAt": "2026-11-30T08:45:03.011Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a056",
+    "documentId": "6b0d378f552a9259f248a055",
+    "applicationId": "6b0d378f552a9259f248a052",
+    "documentType": "address",
+    "qualityScore": 92,
+    "ocrConfidence": 0.93,
+    "rawText": "UTILITY BILL HOLDER: Oscar Martinez ADDRESS: 500 State Capitol Plaza, Harrisburg, PA 17120",
+    "extractedFields": {
+      "document_type": "utility_bill",
+      "full_name": "Oscar Martinez",
+      "date_of_birth": null,
+      "id_number": null,
+      "address": "500 State Capitol Plaza, Harrisburg, PA 17120",
+      "issue_date": "2026-10-15",
+      "expiry_date": null,
+      "confidence": 0.92
+    },
+    "checks": [
+      {
+        "rule": "document_freshness",
+        "name": "Proof Recency",
+        "passed": true,
+        "message": "Recent document"
+      },
+      {
+        "rule": "address_match",
+        "name": "Residential Address Verification",
+        "passed": true,
+        "message": "Address matches application form"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Address proof successfully validated.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:03.015Z",
+    "updatedAt": "2026-11-30T08:45:03.015Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a058",
+    "documentId": "6b0d378f552a9259f248a057",
+    "applicationId": "6b0d378f552a9259f248a052",
+    "documentType": "photograph",
+    "qualityScore": 96,
+    "ocrConfidence": 1,
+    "extractedFields": {
+      "document_type": "portrait",
+      "full_name": "Oscar Martinez",
+      "confidence": 0.98
+    },
+    "checks": [
+      {
+        "rule": "face_detection",
+        "name": "Facial Portrait Verification",
+        "passed": true,
+        "message": "Clear single face detected"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Portrait photo passed verification.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:03.020Z",
+    "updatedAt": "2026-11-30T08:45:03.020Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a05d",
+    "documentId": "6b0d378f552a9259f248a05c",
+    "applicationId": "6b0d378f552a9259f248a05b",
+    "documentType": "identity",
+    "qualityScore": 94,
+    "ocrConfidence": 0.95,
+    "rawText": "OFFICIAL IDENTITY PROOF: Meredith Palmer DOB: 1966-09-19 ID: P44332211",
+    "extractedFields": {
+      "document_type": "passport",
+      "full_name": "Meredith Palmer",
+      "date_of_birth": "1966-09-19",
+      "id_number": "P44332211",
+      "address": null,
+      "issue_date": "2020-01-10",
+      "expiry_date": "2030-01-10",
+      "confidence": 0.94
+    },
+    "checks": [
+      {
+        "rule": "blur",
+        "name": "Image Sharpness",
+        "passed": true,
+        "message": "Sharp image"
+      },
+      {
+        "rule": "name_match",
+        "name": "Full Name Verification",
+        "passed": true,
+        "message": "Name matches application"
+      },
+      {
+        "rule": "document_expiry",
+        "name": "Document Validity & Expiry",
+        "passed": true,
+        "message": "Active valid document"
+      }
+    ],
+    "issues": [],
+    "suggestions": [
+      "No action needed"
+    ],
+    "summary": "Identity document passed initial checks.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:03.026Z",
+    "updatedAt": "2026-11-30T08:45:03.026Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a062",
+    "documentId": "6b0d378f552a9259f248a061",
+    "applicationId": "6b0d378f552a9259f248a060",
+    "documentType": "identity",
+    "qualityScore": 72,
+    "ocrConfidence": 0.95,
+    "rawText": "OFFICIAL IDENTITY PROOF: Creed Bratton DOB: 1943-11-01 ID: P00000001",
+    "extractedFields": {
+      "document_type": "passport",
+      "full_name": "Creed Bratton",
+      "date_of_birth": "1943-11-01",
+      "id_number": "P00000001",
+      "address": null,
+      "issue_date": "2020-01-10",
+      "expiry_date": "2022-04-12",
+      "confidence": 0.94
+    },
+    "checks": [
+      {
+        "rule": "blur",
+        "name": "Image Sharpness",
+        "passed": true,
+        "message": "Sharp image"
+      },
+      {
+        "rule": "name_match",
+        "name": "Full Name Verification",
+        "passed": true,
+        "message": "Name matches application"
+      },
+      {
+        "rule": "document_expiry",
+        "name": "Document Validity & Expiry",
+        "passed": false,
+        "message": "Expired on 2022-04-12"
+      }
+    ],
+    "issues": [
+      "Document expired.",
+      "DOB discrepancy."
+    ],
+    "suggestions": [
+      "Please re-upload a clear, valid document"
+    ],
+    "summary": "Document expired.",
+    "status": "fix_needed",
+    "requiresHumanReview": true,
+    "createdAt": "2026-11-30T08:45:03.033Z",
+    "updatedAt": "2026-11-30T08:45:03.033Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a064",
+    "documentId": "6b0d378f552a9259f248a063",
+    "applicationId": "6b0d378f552a9259f248a060",
+    "documentType": "address",
+    "qualityScore": 75,
+    "ocrConfidence": 0.93,
+    "rawText": "UTILITY BILL HOLDER: Creed Bratton ADDRESS: Quarry Lake, Scranton, PA 18504",
+    "extractedFields": {
+      "document_type": "utility_bill",
+      "full_name": "Creed Bratton",
+      "date_of_birth": null,
+      "id_number": null,
+      "address": "Quarry Lake, Scranton, PA 18504",
+      "issue_date": "2022-03-10",
+      "expiry_date": null,
+      "confidence": 0.92
+    },
+    "checks": [
+      {
+        "rule": "document_freshness",
+        "name": "Proof Recency",
+        "passed": false,
+        "message": "Document is over 180 days old"
+      },
+      {
+        "rule": "address_match",
+        "name": "Residential Address Verification",
+        "passed": true,
+        "message": "Address matches application form"
+      }
+    ],
+    "issues": [
+      "Address proof outdated."
+    ],
+    "suggestions": [
+      "Please upload an address document issued within 180 days"
+    ],
+    "summary": "Address proof outdated.",
+    "status": "fix_needed",
+    "requiresHumanReview": true,
+    "createdAt": "2026-11-30T08:45:03.035Z",
+    "updatedAt": "2026-11-30T08:45:03.035Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a066",
+    "documentId": "6b0d378f552a9259f248a065",
+    "applicationId": "6b0d378f552a9259f248a060",
+    "documentType": "photograph",
+    "qualityScore": 45,
+    "ocrConfidence": 1,
+    "extractedFields": {
+      "document_type": "portrait",
+      "full_name": "Creed Bratton",
+      "confidence": 0.4
+    },
+    "checks": [
+      {
+        "rule": "face_detection",
+        "name": "Facial Portrait Verification",
+        "passed": false,
+        "message": "No human face detected"
+      }
+    ],
+    "issues": [
+      "No human face detected"
+    ],
+    "suggestions": [
+      "Upload an individual portrait facing the camera"
+    ],
+    "summary": "Portrait failed face detection check.",
+    "status": "fix_needed",
+    "requiresHumanReview": true,
+    "createdAt": "2026-11-30T08:45:03.038Z",
+    "updatedAt": "2026-11-30T08:45:03.038Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a06b",
+    "documentId": "6b0d378f552a9259f248a06a",
+    "applicationId": "6b0d378f552a9259f248a069",
+    "documentType": "identity",
+    "qualityScore": 94,
+    "ocrConfidence": 0.95,
+    "rawText": "OFFICIAL IDENTITY PROOF: Phyllis Vance DOB: 1964-07-10 ID: DL-PA-556677",
+    "extractedFields": {
+      "document_type": "passport",
+      "full_name": "Phyllis Vance",
+      "date_of_birth": "1964-07-10",
+      "id_number": "DL-PA-556677",
+      "address": null,
+      "issue_date": "2020-01-10",
+      "expiry_date": "2030-01-10",
+      "confidence": 0.94
+    },
+    "checks": [
+      {
+        "rule": "blur",
+        "name": "Image Sharpness",
+        "passed": true,
+        "message": "Sharp image"
+      },
+      {
+        "rule": "name_match",
+        "name": "Full Name Verification",
+        "passed": true,
+        "message": "Name matches application"
+      },
+      {
+        "rule": "document_expiry",
+        "name": "Document Validity & Expiry",
+        "passed": true,
+        "message": "Active valid document"
+      }
+    ],
+    "issues": [],
+    "suggestions": [
+      "No action needed"
+    ],
+    "summary": "Identity document passed initial checks.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:03.043Z",
+    "updatedAt": "2026-11-30T08:45:03.043Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a06d",
+    "documentId": "6b0d378f552a9259f248a06c",
+    "applicationId": "6b0d378f552a9259f248a069",
+    "documentType": "address",
+    "qualityScore": 92,
+    "ocrConfidence": 0.93,
+    "rawText": "UTILITY BILL HOLDER: Phyllis Vance ADDRESS: 90 Pine Needle Lane, Scranton, PA 18504",
+    "extractedFields": {
+      "document_type": "utility_bill",
+      "full_name": "Phyllis Vance",
+      "date_of_birth": null,
+      "id_number": null,
+      "address": "90 Pine Needle Lane, Scranton, PA 18504",
+      "issue_date": "2026-10-15",
+      "expiry_date": null,
+      "confidence": 0.92
+    },
+    "checks": [
+      {
+        "rule": "document_freshness",
+        "name": "Proof Recency",
+        "passed": true,
+        "message": "Recent document"
+      },
+      {
+        "rule": "address_match",
+        "name": "Residential Address Verification",
+        "passed": true,
+        "message": "Address matches application form"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Address proof successfully validated.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:03.048Z",
+    "updatedAt": "2026-11-30T08:45:03.048Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a06f",
+    "documentId": "6b0d378f552a9259f248a06e",
+    "applicationId": "6b0d378f552a9259f248a069",
+    "documentType": "photograph",
+    "qualityScore": 96,
+    "ocrConfidence": 1,
+    "extractedFields": {
+      "document_type": "portrait",
+      "full_name": "Phyllis Vance",
+      "confidence": 0.98
+    },
+    "checks": [
+      {
+        "rule": "face_detection",
+        "name": "Facial Portrait Verification",
+        "passed": true,
+        "message": "Clear single face detected"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Portrait photo passed verification.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:03.051Z",
+    "updatedAt": "2026-11-30T08:45:03.051Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a074",
+    "documentId": "6b0d378f552a9259f248a073",
+    "applicationId": "6b0d378f552a9259f248a072",
+    "documentType": "identity",
+    "qualityScore": 94,
+    "ocrConfidence": 0.95,
+    "rawText": "OFFICIAL IDENTITY PROOF: Andy Bernard DOB: 1973-04-14 ID: P11993388",
+    "extractedFields": {
+      "document_type": "passport",
+      "full_name": "Andy Bernard",
+      "date_of_birth": "1973-04-14",
+      "id_number": "P11993388",
+      "address": null,
+      "issue_date": "2020-01-10",
+      "expiry_date": "2030-01-10",
+      "confidence": 0.94
+    },
+    "checks": [
+      {
+        "rule": "blur",
+        "name": "Image Sharpness",
+        "passed": true,
+        "message": "Sharp image"
+      },
+      {
+        "rule": "name_match",
+        "name": "Full Name Verification",
+        "passed": true,
+        "message": "Name matches application"
+      },
+      {
+        "rule": "document_expiry",
+        "name": "Document Validity & Expiry",
+        "passed": true,
+        "message": "Active valid document"
+      }
+    ],
+    "issues": [],
+    "suggestions": [
+      "No action needed"
+    ],
+    "summary": "Identity document passed initial checks.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:03.056Z",
+    "updatedAt": "2026-11-30T08:45:03.056Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a076",
+    "documentId": "6b0d378f552a9259f248a075",
+    "applicationId": "6b0d378f552a9259f248a072",
+    "documentType": "address",
+    "qualityScore": 92,
+    "ocrConfidence": 0.93,
+    "rawText": "UTILITY BILL HOLDER: Andy Bernard ADDRESS: 1 Cayuga Heights, Ithaca, NY 14850",
+    "extractedFields": {
+      "document_type": "utility_bill",
+      "full_name": "Andy Bernard",
+      "date_of_birth": null,
+      "id_number": null,
+      "address": "1 Cayuga Heights, Ithaca, NY 14850",
+      "issue_date": "2026-10-15",
+      "expiry_date": null,
+      "confidence": 0.92
+    },
+    "checks": [
+      {
+        "rule": "document_freshness",
+        "name": "Proof Recency",
+        "passed": true,
+        "message": "Recent document"
+      },
+      {
+        "rule": "address_match",
+        "name": "Residential Address Verification",
+        "passed": true,
+        "message": "Address matches application form"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Address proof successfully validated.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:03.058Z",
+    "updatedAt": "2026-11-30T08:45:03.058Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a078",
+    "documentId": "6b0d378f552a9259f248a077",
+    "applicationId": "6b0d378f552a9259f248a072",
+    "documentType": "photograph",
+    "qualityScore": 96,
+    "ocrConfidence": 1,
+    "extractedFields": {
+      "document_type": "portrait",
+      "full_name": "Andy Bernard",
+      "confidence": 0.98
+    },
+    "checks": [
+      {
+        "rule": "face_detection",
+        "name": "Facial Portrait Verification",
+        "passed": true,
+        "message": "Clear single face detected"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Portrait photo passed verification.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:03.062Z",
+    "updatedAt": "2026-11-30T08:45:03.062Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a080",
+    "documentId": "6b0d378f552a9259f248a07f",
+    "applicationId": "6b0d378f552a9259f248a07e",
+    "documentType": "identity",
+    "qualityScore": 94,
+    "ocrConfidence": 0.95,
+    "rawText": "OFFICIAL IDENTITY PROOF: Darryl Philbin DOB: 1975-10-25 ID: P55443322",
+    "extractedFields": {
+      "document_type": "passport",
+      "full_name": "Darryl Philbin",
+      "date_of_birth": "1975-10-25",
+      "id_number": "P55443322",
+      "address": null,
+      "issue_date": "2020-01-10",
+      "expiry_date": "2030-01-10",
+      "confidence": 0.94
+    },
+    "checks": [
+      {
+        "rule": "blur",
+        "name": "Image Sharpness",
+        "passed": true,
+        "message": "Sharp image"
+      },
+      {
+        "rule": "name_match",
+        "name": "Full Name Verification",
+        "passed": true,
+        "message": "Name matches application"
+      },
+      {
+        "rule": "document_expiry",
+        "name": "Document Validity & Expiry",
+        "passed": true,
+        "message": "Active valid document"
+      }
+    ],
+    "issues": [],
+    "suggestions": [
+      "No action needed"
+    ],
+    "summary": "Identity document passed initial checks.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:03.071Z",
+    "updatedAt": "2026-11-30T08:45:03.071Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a082",
+    "documentId": "6b0d378f552a9259f248a081",
+    "applicationId": "6b0d378f552a9259f248a07e",
+    "documentType": "address",
+    "qualityScore": 92,
+    "ocrConfidence": 0.93,
+    "rawText": "UTILITY BILL HOLDER: Darryl Philbin ADDRESS: 120 Market Street, Austin, TX 78701",
+    "extractedFields": {
+      "document_type": "utility_bill",
+      "full_name": "Darryl Philbin",
+      "date_of_birth": null,
+      "id_number": null,
+      "address": "120 Market Street, Austin, TX 78701",
+      "issue_date": "2026-10-15",
+      "expiry_date": null,
+      "confidence": 0.92
+    },
+    "checks": [
+      {
+        "rule": "document_freshness",
+        "name": "Proof Recency",
+        "passed": true,
+        "message": "Recent document"
+      },
+      {
+        "rule": "address_match",
+        "name": "Residential Address Verification",
+        "passed": true,
+        "message": "Address matches application form"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Address proof successfully validated.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:03.075Z",
+    "updatedAt": "2026-11-30T08:45:03.075Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a084",
+    "documentId": "6b0d378f552a9259f248a083",
+    "applicationId": "6b0d378f552a9259f248a07e",
+    "documentType": "photograph",
+    "qualityScore": 96,
+    "ocrConfidence": 1,
+    "extractedFields": {
+      "document_type": "portrait",
+      "full_name": "Darryl Philbin",
+      "confidence": 0.98
+    },
+    "checks": [
+      {
+        "rule": "face_detection",
+        "name": "Facial Portrait Verification",
+        "passed": true,
+        "message": "Clear single face detected"
+      }
+    ],
+    "issues": [],
+    "suggestions": [],
+    "summary": "Portrait photo passed verification.",
+    "status": "passed",
+    "requiresHumanReview": false,
+    "createdAt": "2026-11-30T08:45:03.077Z",
+    "updatedAt": "2026-11-30T08:45:03.077Z"
+  }
+]

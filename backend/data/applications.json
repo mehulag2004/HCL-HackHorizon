@@ -1,0 +1,382 @@
+[
+  {
+    "_id": "6b0d378e552a9259f2489fde",
+    "userId": "6b0d378e552a9259f2489fdc",
+    "formData": {
+      "full_name": "Johnathan Doe",
+      "date_of_birth": "1990-05-15",
+      "id_number": "P98765432",
+      "address": "742 Evergreen Terrace, Springfield, IL 62704",
+      "email": "john.doe@example.com",
+      "phone": "+1-555-100-2000"
+    },
+    "status": "ready_for_review",
+    "reviewerNotes": "",
+    "rejectionReason": "",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "createdAt": "2026-11-27T00:45:02.709Z",
+    "updatedAt": "2026-11-30T08:45:02.710Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f2489fe6",
+    "userId": "6b0d378e552a9259f2489fdd",
+    "formData": {
+      "full_name": "Sarah Jenkins",
+      "date_of_birth": "1988-11-20",
+      "id_number": "P54321098",
+      "address": "124 Conch Street, Bikini Bottom, Pacific",
+      "email": "sarah.jenkins@example.com",
+      "phone": "+1-555-101-2001"
+    },
+    "status": "needs_action",
+    "reviewerNotes": "",
+    "rejectionReason": "",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "createdAt": "2026-11-27T04:45:02.726Z",
+    "updatedAt": "2026-11-30T08:45:02.726Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f2489fef",
+    "userId": "6b0d378e552a9259f2489fee",
+    "formData": {
+      "full_name": "Michael Gary Scott",
+      "date_of_birth": "1965-03-15",
+      "id_number": "DL-PA-998811",
+      "address": "1725 Slough Avenue, Scranton, PA 18504",
+      "email": "michael.scott@dundermifflin.com",
+      "phone": "+1-555-102-2002"
+    },
+    "status": "needs_action",
+    "reviewerNotes": "",
+    "rejectionReason": "",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "createdAt": "2026-11-27T08:45:02.750Z",
+    "updatedAt": "2026-11-30T08:45:02.753Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f2489ff8",
+    "userId": "6b0d378e552a9259f2489ff7",
+    "formData": {
+      "full_name": "David Wallace",
+      "date_of_birth": "1968-07-22",
+      "id_number": "P44556677",
+      "address": "42 Wallaby Way, Sydney, NSW",
+      "email": "david.wallace@suckit.com",
+      "phone": "+1-555-103-2003"
+    },
+    "status": "needs_action",
+    "reviewerNotes": "",
+    "rejectionReason": "",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "createdAt": "2026-11-27T12:45:02.772Z",
+    "updatedAt": "2026-11-30T08:45:02.773Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a001",
+    "userId": "6b0d378e552a9259f248a000",
+    "formData": {
+      "full_name": "Pamela Beesly",
+      "date_of_birth": "1979-03-25",
+      "id_number": "P33221100",
+      "address": "742 Evergreen Terrace, Springfield, IL 62704",
+      "email": "pam.beesly@artschool.edu",
+      "phone": "+1-555-104-2004"
+    },
+    "status": "needs_action",
+    "reviewerNotes": "",
+    "rejectionReason": "",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "createdAt": "2026-11-27T16:45:02.802Z",
+    "updatedAt": "2026-11-30T08:45:02.803Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a00a",
+    "userId": "6b0d378e552a9259f248a009",
+    "formData": {
+      "full_name": "Jim Halpert",
+      "date_of_birth": "1978-10-01",
+      "id_number": "P66778899",
+      "address": "343 Walnut Street, Philadelphia, PA 19106",
+      "email": "jim.halpert@athlead.com",
+      "phone": "+1-555-105-2005"
+    },
+    "status": "approved",
+    "reviewerNotes": "Verified against national database records. All checks clear.",
+    "rejectionReason": "",
+    "reviewedBy": "Eleanor Vance (Senior Compliance Officer)",
+    "reviewedAt": "2026-11-30T08:45:02.826Z",
+    "createdAt": "2026-11-27T20:45:02.826Z",
+    "updatedAt": "2026-11-30T08:45:02.830Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a013",
+    "userId": "6b0d378e552a9259f248a012",
+    "formData": {
+      "full_name": "Dwight Kurt Schrute",
+      "date_of_birth": "1970-01-20",
+      "id_number": "DL-PA-123456",
+      "address": "Schrute Farms, Honesdale, PA 18431",
+      "email": "dwight.schrute@schrutefarms.com",
+      "phone": "+1-555-106-2006"
+    },
+    "status": "ready_for_review",
+    "reviewerNotes": "",
+    "rejectionReason": "",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "createdAt": "2026-11-28T00:45:02.843Z",
+    "updatedAt": "2026-11-30T08:45:02.853Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a01c",
+    "userId": "6b0d378e552a9259f248a01b",
+    "formData": {
+      "full_name": "Ryan Howard",
+      "date_of_birth": "1982-05-05",
+      "id_number": "P00099988",
+      "address": "Bowling Alley Loft, Scranton, PA 18504",
+      "email": "ryan.howard@wuphf.com",
+      "phone": "+1-555-107-2007"
+    },
+    "status": "rejected",
+    "reviewerNotes": "Applicant did not rectify flagged items within 14 business days.",
+    "rejectionReason": "Repeatedly failed image quality thresholds and address document does not match applicant.",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "createdAt": "2026-11-28T04:45:02.871Z",
+    "updatedAt": "2026-11-30T08:45:02.877Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a025",
+    "userId": "6b0d378e552a9259f248a024",
+    "formData": {
+      "full_name": "Angela Martin",
+      "date_of_birth": "1974-06-25",
+      "id_number": "P77889911",
+      "address": "45 Feline Way, Scranton, PA 18504",
+      "email": "angela.martin@cats.org",
+      "phone": "+1-555-108-2008"
+    },
+    "status": "ready_for_review",
+    "reviewerNotes": "",
+    "rejectionReason": "",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "createdAt": "2026-11-28T08:45:02.901Z",
+    "updatedAt": "2026-11-30T08:45:02.902Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a02e",
+    "userId": "6b0d378e552a9259f248a02d",
+    "formData": {
+      "full_name": "Stanley Hudson",
+      "date_of_birth": "1958-07-15",
+      "id_number": "DL-FL-445522",
+      "address": "88 Lighthouse Cove, Tampa, FL 33602",
+      "email": "stanley.hudson@florida.com",
+      "phone": "+1-555-109-2009"
+    },
+    "status": "approved",
+    "reviewerNotes": "Standard retirement onboarding pass.",
+    "rejectionReason": "",
+    "reviewedBy": "Eleanor Vance (Senior Compliance Officer)",
+    "reviewedAt": "2026-11-30T08:45:02.939Z",
+    "createdAt": "2026-11-28T12:45:02.939Z",
+    "updatedAt": "2026-11-30T08:45:02.941Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a037",
+    "userId": "6b0d378e552a9259f248a036",
+    "formData": {
+      "full_name": "Kevin Malone",
+      "date_of_birth": "1972-11-29",
+      "id_number": "P12398745",
+      "address": "10 Chili Road, Scranton, PA 18504",
+      "email": "kevin.malone@chili.com",
+      "phone": "+1-555-110-2010"
+    },
+    "status": "needs_action",
+    "reviewerNotes": "",
+    "rejectionReason": "",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "createdAt": "2026-11-28T16:45:02.960Z",
+    "updatedAt": "2026-11-30T08:45:02.962Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a040",
+    "userId": "6b0d378e552a9259f248a03f",
+    "formData": {
+      "full_name": "Toby Flenderson",
+      "date_of_birth": "1963-02-22",
+      "id_number": "P99112233",
+      "address": "Playa Hermosa, Guanacaste, Costa Rica",
+      "email": "toby.flenderson@costarica.com",
+      "phone": "+1-555-111-2011"
+    },
+    "status": "needs_action",
+    "reviewerNotes": "",
+    "rejectionReason": "",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "createdAt": "2026-11-28T20:45:02.982Z",
+    "updatedAt": "2026-11-30T08:45:02.983Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a049",
+    "userId": "6b0d378e552a9259f248a048",
+    "formData": {
+      "full_name": "Kelly Kapoor",
+      "date_of_birth": "1980-04-05",
+      "id_number": "DL-OH-882211",
+      "address": "22 Fashion Court, Scranton, PA 18504",
+      "email": "kelly.kapoor@customerlove.com",
+      "phone": "+1-555-112-2012"
+    },
+    "status": "ready_for_review",
+    "reviewerNotes": "",
+    "rejectionReason": "",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "createdAt": "2026-11-29T00:45:02.997Z",
+    "updatedAt": "2026-11-30T08:45:02.998Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a052",
+    "userId": "6b0d378f552a9259f248a051",
+    "formData": {
+      "full_name": "Oscar Martinez",
+      "date_of_birth": "1968-12-08",
+      "id_number": "P88334411",
+      "address": "500 State Capitol Plaza, Harrisburg, PA 17120",
+      "email": "oscar.martinez@senate.gov",
+      "phone": "+1-555-113-2013"
+    },
+    "status": "approved",
+    "reviewerNotes": "Public official background check complete and verified.",
+    "rejectionReason": "",
+    "reviewedBy": "Eleanor Vance (Senior Compliance Officer)",
+    "reviewedAt": "2026-11-30T08:45:03.008Z",
+    "createdAt": "2026-11-29T04:45:03.008Z",
+    "updatedAt": "2026-11-30T08:45:03.008Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a05b",
+    "userId": "6b0d378f552a9259f248a05a",
+    "formData": {
+      "full_name": "Meredith Palmer",
+      "date_of_birth": "1966-09-19",
+      "id_number": "P44332211",
+      "address": "14 Fox Run Road, Scranton, PA 18504",
+      "email": "meredith.palmer@phd.edu",
+      "phone": "+1-555-114-2014"
+    },
+    "status": "draft",
+    "reviewerNotes": "",
+    "rejectionReason": "",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "createdAt": "2026-11-29T08:45:03.023Z",
+    "updatedAt": "2026-11-30T08:45:03.023Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a060",
+    "userId": "6b0d378f552a9259f248a05f",
+    "formData": {
+      "full_name": "Creed Bratton",
+      "date_of_birth": "1943-11-01",
+      "id_number": "P00000001",
+      "address": "Quarry Lake, Scranton, PA 18504",
+      "email": "creed.bratton@scuba.net",
+      "phone": "+1-555-115-2015"
+    },
+    "status": "needs_action",
+    "reviewerNotes": "",
+    "rejectionReason": "",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "createdAt": "2026-11-29T12:45:03.030Z",
+    "updatedAt": "2026-11-30T08:45:03.031Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a069",
+    "userId": "6b0d378f552a9259f248a068",
+    "formData": {
+      "full_name": "Phyllis Vance",
+      "date_of_birth": "1964-07-10",
+      "id_number": "DL-PA-556677",
+      "address": "90 Pine Needle Lane, Scranton, PA 18504",
+      "email": "phyllis.vance@vancerefrigeration.com",
+      "phone": "+1-555-116-2016"
+    },
+    "status": "approved",
+    "reviewerNotes": "Corporate director verified.",
+    "rejectionReason": "",
+    "reviewedBy": "Eleanor Vance (Senior Compliance Officer)",
+    "reviewedAt": "2026-11-30T08:45:03.040Z",
+    "createdAt": "2026-11-29T16:45:03.040Z",
+    "updatedAt": "2026-11-30T08:45:03.041Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a072",
+    "userId": "6b0d378f552a9259f248a071",
+    "formData": {
+      "full_name": "Andy Bernard",
+      "date_of_birth": "1973-04-14",
+      "id_number": "P11993388",
+      "address": "1 Cayuga Heights, Ithaca, NY 14850",
+      "email": "andy.bernard@cornell.edu",
+      "phone": "+1-555-117-2017"
+    },
+    "status": "ready_for_review",
+    "reviewerNotes": "",
+    "rejectionReason": "",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "createdAt": "2026-11-29T20:45:03.053Z",
+    "updatedAt": "2026-11-30T08:45:03.054Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a07b",
+    "userId": "6b0d378f552a9259f248a07a",
+    "formData": {
+      "full_name": "Erin Hannon",
+      "date_of_birth": "1986-05-01",
+      "id_number": "DL-PA-771122",
+      "address": "15 Maple Avenue, Scranton, PA 18504",
+      "email": "erin.hannon@fosterlove.org",
+      "phone": "+1-555-118-2018"
+    },
+    "status": "draft",
+    "reviewerNotes": "",
+    "rejectionReason": "",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "createdAt": "2026-11-30T00:45:03.065Z",
+    "updatedAt": "2026-11-30T08:45:03.066Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a07e",
+    "userId": "6b0d378f552a9259f248a07d",
+    "formData": {
+      "full_name": "Darryl Philbin",
+      "date_of_birth": "1975-10-25",
+      "id_number": "P55443322",
+      "address": "120 Market Street, Austin, TX 78701",
+      "email": "darryl.philbin@athlead.com",
+      "phone": "+1-555-119-2019"
+    },
+    "status": "approved",
+    "reviewerNotes": "Verified via national identity database cross-reference.",
+    "rejectionReason": "",
+    "reviewedBy": "Eleanor Vance (Senior Compliance Officer)",
+    "reviewedAt": "2026-11-30T08:45:03.068Z",
+    "createdAt": "2026-11-30T04:45:03.068Z",
+    "updatedAt": "2026-11-30T08:45:03.069Z"
+  }
+]

@@ -1,0 +1,262 @@
+[
+  {
+    "_id": "6b0d378e552a9259f2489fe5",
+    "applicationId": "6b0d378e552a9259f2489fde",
+    "actor": "Johnathan Doe",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Happy Path - All Documents Valid",
+      "status": "ready_for_review"
+    },
+    "createdAt": "2026-11-30T08:45:02.725Z",
+    "updatedAt": "2026-11-30T08:45:02.725Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f2489fed",
+    "applicationId": "6b0d378e552a9259f2489fe6",
+    "actor": "Sarah Jenkins",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Expired Passport Detected",
+      "status": "needs_action"
+    },
+    "createdAt": "2026-11-30T08:45:02.747Z",
+    "updatedAt": "2026-11-30T08:45:02.747Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f2489ff6",
+    "applicationId": "6b0d378e552a9259f2489fef",
+    "actor": "Michael Gary Scott",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Name Mismatch on ID Document",
+      "status": "needs_action"
+    },
+    "createdAt": "2026-11-30T08:45:02.768Z",
+    "updatedAt": "2026-11-30T08:45:02.768Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f2489fff",
+    "applicationId": "6b0d378e552a9259f2489ff8",
+    "actor": "David Wallace",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Blurry Document Image - Unreadable OCR",
+      "status": "needs_action"
+    },
+    "createdAt": "2026-11-30T08:45:02.799Z",
+    "updatedAt": "2026-11-30T08:45:02.799Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a008",
+    "applicationId": "6b0d378e552a9259f248a001",
+    "actor": "Pamela Beesly",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Proof of Address Not Recent (> 180 Days)",
+      "status": "needs_action"
+    },
+    "createdAt": "2026-11-30T08:45:02.825Z",
+    "updatedAt": "2026-11-30T08:45:02.825Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a011",
+    "applicationId": "6b0d378e552a9259f248a00a",
+    "actor": "Jim Halpert",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Clean Application Approved by Reviewer",
+      "status": "approved"
+    },
+    "createdAt": "2026-11-30T08:45:02.839Z",
+    "updatedAt": "2026-11-30T08:45:02.839Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a01a",
+    "applicationId": "6b0d378e552a9259f248a013",
+    "actor": "Dwight Kurt Schrute",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Awaiting Human Verification Queue",
+      "status": "ready_for_review"
+    },
+    "createdAt": "2026-11-30T08:45:02.868Z",
+    "updatedAt": "2026-11-30T08:45:02.868Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a023",
+    "applicationId": "6b0d378e552a9259f248a01c",
+    "actor": "Ryan Howard",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Rejected - Forged or Illegible Documents",
+      "status": "rejected"
+    },
+    "createdAt": "2026-11-30T08:45:02.895Z",
+    "updatedAt": "2026-11-30T08:45:02.895Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a02c",
+    "applicationId": "6b0d378e552a9259f248a025",
+    "actor": "Angela Martin",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Ready for Review - Minor Warning",
+      "status": "ready_for_review"
+    },
+    "createdAt": "2026-11-30T08:45:02.934Z",
+    "updatedAt": "2026-11-30T08:45:02.934Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a035",
+    "applicationId": "6b0d378e552a9259f248a02e",
+    "actor": "Stanley Hudson",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Fast-Track Approved",
+      "status": "approved"
+    },
+    "createdAt": "2026-11-30T08:45:02.958Z",
+    "updatedAt": "2026-11-30T08:45:02.958Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a03e",
+    "applicationId": "6b0d378e552a9259f248a037",
+    "actor": "Kevin Malone",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Portrait Missing Facial Features",
+      "status": "needs_action"
+    },
+    "createdAt": "2026-11-30T08:45:02.981Z",
+    "updatedAt": "2026-11-30T08:45:02.981Z"
+  },
+  {
+    "_id": "6b0d378e552a9259f248a047",
+    "applicationId": "6b0d378e552a9259f248a040",
+    "actor": "Toby Flenderson",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Address Mismatch on Proof",
+      "status": "needs_action"
+    },
+    "createdAt": "2026-11-30T08:45:02.994Z",
+    "updatedAt": "2026-11-30T08:45:02.994Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a050",
+    "applicationId": "6b0d378e552a9259f248a049",
+    "actor": "Kelly Kapoor",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Clear Submission Ready for Officer",
+      "status": "ready_for_review"
+    },
+    "createdAt": "2026-11-30T08:45:03.006Z",
+    "updatedAt": "2026-11-30T08:45:03.006Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a059",
+    "applicationId": "6b0d378f552a9259f248a052",
+    "actor": "Oscar Martinez",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Compliance Approved",
+      "status": "approved"
+    },
+    "createdAt": "2026-11-30T08:45:03.021Z",
+    "updatedAt": "2026-11-30T08:45:03.021Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a05e",
+    "applicationId": "6b0d378f552a9259f248a05b",
+    "actor": "Meredith Palmer",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Draft Application - Documents Pending",
+      "status": "draft"
+    },
+    "createdAt": "2026-11-30T08:45:03.028Z",
+    "updatedAt": "2026-11-30T08:45:03.028Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a067",
+    "applicationId": "6b0d378f552a9259f248a060",
+    "actor": "Creed Bratton",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Flagged High Risk - Multiple Discrepancies",
+      "status": "needs_action"
+    },
+    "createdAt": "2026-11-30T08:45:03.039Z",
+    "updatedAt": "2026-11-30T08:45:03.039Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a070",
+    "applicationId": "6b0d378f552a9259f248a069",
+    "actor": "Phyllis Vance",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Corporate Verification Approved",
+      "status": "approved"
+    },
+    "createdAt": "2026-11-30T08:45:03.052Z",
+    "updatedAt": "2026-11-30T08:45:03.052Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a079",
+    "applicationId": "6b0d378f552a9259f248a072",
+    "actor": "Andy Bernard",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Ivy League Alum - Clean Submission",
+      "status": "ready_for_review"
+    },
+    "createdAt": "2026-11-30T08:45:03.063Z",
+    "updatedAt": "2026-11-30T08:45:03.063Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a07c",
+    "applicationId": "6b0d378f552a9259f248a07b",
+    "actor": "Erin Hannon",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Draft Application - Initial Stage",
+      "status": "draft"
+    },
+    "createdAt": "2026-11-30T08:45:03.067Z",
+    "updatedAt": "2026-11-30T08:45:03.067Z"
+  },
+  {
+    "_id": "6b0d378f552a9259f248a085",
+    "applicationId": "6b0d378f552a9259f248a07e",
+    "actor": "Darryl Philbin",
+    "role": "customer",
+    "action": "APPLICATION_SUBMITTED",
+    "details": {
+      "scenario": "Executive Onboarding Fast-Track",
+      "status": "approved"
+    },
+    "createdAt": "2026-11-30T08:45:03.080Z",
+    "updatedAt": "2026-11-30T08:45:03.080Z"
+  }
+]

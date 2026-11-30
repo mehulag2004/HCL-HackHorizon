@@ -1,0 +1,6 @@
+METRO ELECTRIC UTILITY BILL
+Account Holder: Johnathan Doe
+Billing Address: 742 Evergreen Terrace, Springfield, IL 62704
+Account Number: METRO-887766
+Issue Date: 2022-03-10
+Status: PAID IN FULL
